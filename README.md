@@ -1,13 +1,13 @@
 # react-native-tabs
 
-![](http://static.guofangchao.com/github/rn-tabs-top.gif)
+![](https://static.guofangchao.com/github/rn-tabs-top.gif)
 
 #### 项目介绍
 tab标签的头部组件.点击触发跳转事件并将触发的tab移动到app中间位置.
 
 内部使用渲染优化,没有变化的时候不再重复刷新渲染结果.
 
-![](http://static.guofangchao.com/tab-yanshi.gif)
+![](https://static.guofangchao.com/tab-yanshi.gif)
 #### 安装教程
 
 1. 安装tabs组件.`npm i --save react-native-tabs-top`
